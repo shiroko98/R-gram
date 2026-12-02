@@ -1,0 +1,22 @@
+# Runtime logs and experiment outputs
+experiments/logs/
+runs/
+outputs/
+**/outputs/
+cache/
+**/__pycache__/
+*.py[cod]
+*.so
+*.lock
+
+# Model weights and checkpoints
+*.ckpt
+*.pth
+*.pt
+*.safetensors
+*.bin
+*.gguf
+
+# Local environment settings
+.env
+*.local.sh

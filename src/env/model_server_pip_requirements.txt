@@ -1,0 +1,4 @@
+# Project dependencies only; torch is installed separately by the GPU installer.
+-r ../requirements-hf.txt
+wandb>=0.19,<1
+ninja>=1.11,<2
